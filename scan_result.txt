@@ -1,0 +1,64 @@
+# Nmap 7.97 scan initiated Mon Aug  4 20:34:20 2025 as: nmap -sS -oN scan_result.txt 192.168.1.0/24
+Nmap scan report for 192.168.1.1
+Host is up (0.028s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+23/tcp   open  telnet
+53/tcp   open  domain
+80/tcp   open  http
+1900/tcp open  upnp
+MAC Address: AC:15:A2:7F:5C:70 (TP-Link Limited)
+
+Nmap scan report for 192.168.1.100
+Host is up (0.025s latency).
+All 1000 scanned ports on 192.168.1.100 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 0E:B3:AD:16:08:DF (Unknown)
+
+Nmap scan report for 192.168.1.103
+Host is up (0.011s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT     STATE    SERVICE
+5060/tcp filtered sip
+MAC Address: 2A:8A:A4:DF:7C:68 (Unknown)
+
+Nmap scan report for 192.168.1.104
+Host is up (0.0070s latency).
+All 1000 scanned ports on 192.168.1.104 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: FA:A1:1E:5C:DB:5E (Unknown)
+
+Nmap scan report for 192.168.1.109
+Host is up (0.024s latency).
+All 1000 scanned ports on 192.168.1.109 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 76:F2:FB:EA:DE:72 (Unknown)
+
+Nmap scan report for 192.168.1.117
+Host is up (0.035s latency).
+All 1000 scanned ports on 192.168.1.117 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 4A:60:9D:02:60:E0 (Unknown)
+
+Nmap scan report for 192.168.1.118
+Host is up (0.058s latency).
+All 1000 scanned ports on 192.168.1.118 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: D0:B1:28:D3:AB:FF (Samsung Electronics)
+
+Nmap scan report for 192.168.1.120
+Host is up (0.064s latency).
+All 1000 scanned ports on 192.168.1.120 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: BE:34:F6:9B:DD:BB (Unknown)
+
+Nmap scan report for 192.168.1.131
+Host is up (0.00085s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+7070/tcp open  realserver
+
+# Nmap done at Mon Aug  4 20:35:27 2025 -- 256 IP addresses (9 hosts up) scanned in 66.71 seconds
